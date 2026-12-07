@@ -1,0 +1,2 @@
+# Công cụ Python dùng thư viện chuẩn; chỉ cần pytest để chạy test.
+pytest>=7

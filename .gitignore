@@ -1,0 +1,28 @@
+# --- File game: KHÔNG BAO GIỜ commit ---
+work/
+dist/
+*.pkg
+*.vpk
+*.zrif
+zrif*.txt
+eboot.bin
+sce_sys/
+sce_module/
+*.loc
+*.loc2
+*.psarc
+*.xdelta.tmp
+
+# --- Python ---
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Hệ điều hành / editor ---
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.claude/settings.local.json

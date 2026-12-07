@@ -1,0 +1,15 @@
+{
+  "name": "VietHoa-PsVita",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y xdelta3 && pip install -r requirements.txt && mkdir -p work dist",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "redhat.vscode-xml", "ms-vscode.hexeditor"],
+      "settings": {
+        "editor.renderControlCharacters": true,
+        "editor.unicodeHighlight.invisibleCharacters": true,
+        "files.encoding": "utf8"
+      }
+    }
+  }
+}

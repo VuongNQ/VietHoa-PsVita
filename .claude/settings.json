@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m pytest:*)",
+      "Bash(python3 -m pytest:*)",
+      "Bash(python tools/*)",
+      "Bash(python3 tools/*)",
+      "Bash(ls:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)"
+    ],
+    "deny": [
+      "Bash(git add work/*)",
+      "Bash(git add dist/*)",
+      "Bash(git add -f:*)"
+    ]
+  }
+}
